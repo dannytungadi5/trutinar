@@ -7,6 +7,8 @@ the data the room was opened with.
 
 Devnet only. These accounts hold no money and prove nothing about mainnet.
 
+Everything in this repository was built in December 2026, between 10 and 12 December.
+
 ## How Solana is used
 
 **The program.** One Anchor program on devnet,
